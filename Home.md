@@ -2,7 +2,7 @@
 
 This Idea is all about building an application where we'll provide all kind of platforms for teachers and students. which would be the combination of various applications we already have. The list of application has given below: 
 
-## Some applications related to the idea:
+### Some applications related to the idea:
 
 1. Google classroom
 2. Blackboard
